@@ -1,3 +1,11 @@
+## [3.1.10](https://github.com/kouts/vue3-ts-vite-starter-template/compare/v3.1.9...v3.1.10) (2026-12-26)
+
+
+### Bug Fixes
+
+* **deps:** update cross-spawn to 7.1.2 ([e2bb862](https://github.com/kouts/vue3-ts-vite-starter-template/commit/e2bb8625496651003a8b33a0dc408eb3be7bd69d))
+* **deps:** update starter template packages ([025bc71](https://github.com/kouts/vue3-ts-vite-starter-template/commit/025bc714ffbb4a11c0c29246d78314f72ab243ec))
+
 ## [3.1.9](https://github.com/kouts/vue3-ts-vite-starter-template/compare/v3.1.8...v3.1.9) (2026-11-21)
 
 
